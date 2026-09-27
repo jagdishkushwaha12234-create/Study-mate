@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate AI",
+  "description": "AI-Powered Student Learning App with personal tutor, interactive blackboard, voice learning, notes, and gamified practice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
